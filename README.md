@@ -1,34 +1,59 @@
 🕸️ WEBWEAVER
 Crawl. Discover. Extract.
 
-WEBWEAVER is a simple yet powerful Python-based web crawling and URL discovery tool built to make finding links easier.
+<p align="center">
+<b>A simple, lightweight, and beginner-friendly Python web crawling tool.</b>
+<br>
+Discover links. Filter URLs. Explore websites.
+</p>
 
-It visits a webpage, extracts its hyperlinks, and filters them based on a keyword provided by the user. Whether you're exploring website structures, learning web scraping, or simply looking for specific URLs, WEBWEAVER makes the process quick and straightforward.
+<p align="center">
+<img src="screenshots/preview.png" alt="WEBWEAVER Preview" width="750">
+</p>
 
-Designed with a clean and colorful terminal interface, WEBWEAVER combines simplicity, functionality, and a little hacker-style aesthetics.
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Version-1.0.0-green" alt="Version">
+<img src="https://img.shields.io/badge/License-MIT-yellow" alt="License">
+<img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey" alt="Platforms">
+</p>
 
-## 📸 Preview
+📖 About WEBWEAVER
 
-![WEBWEAVER Preview](screenshots/preview.png)
+WEBWEAVER is a Python-based web crawling and URL discovery tool designed to make finding website links simple and fast.
 
+Instead of manually searching through a webpage, WEBWEAVER automatically visits a URL, extracts its hyperlinks, and filters the results using a keyword provided by the user.
+
+Whether you're a beginner learning Python, exploring HTML, or interested in web scraping, WEBWEAVER provides a simple way to get started.
+
+⚡ What can it do?
+Enter a website URL.
+Provide a keyword to search for.
+WEBWEAVER fetches the webpage.
+Extracts all available hyperlinks.
+Filters links containing your keyword.
+Displays matching results in a colorful terminal interface.
+
+Simple input. Fast scanning. Useful results.
 
 ✨ Features
-🔍 Website Crawling – Fetches webpage content using HTTP requests.
-🔗 URL Extraction – Automatically extracts hyperlinks from HTML pages.
-🎯 Keyword Filtering – Finds links containing your specified keyword.
-🎨 Beautiful Terminal UI – Interactive and colorful output powered by Rich.
-🖍️ Keyword Highlighting – Highlights matching keywords in the results.
-⚡ Lightweight & Fast – Minimal dependencies and easy execution.
-🛡️ Basic Error Handling – Handles connection failures and unsuccessful HTTP responses.
+Feature	Description
+🔍 Website Crawling	Fetches webpage content using HTTP requests.
+🔗 URL Extraction	Automatically extracts hyperlinks from HTML.
+🎯 Keyword Filtering	Finds URLs containing your specified keyword.
+🎨 Colorful Terminal UI	Beautiful terminal interface powered by Rich.
+🖍️ Keyword Highlighting	Highlights matching keywords in the output.
+⚡ Lightweight	Simple Python tool with minimal dependencies.
+🛡️ Error Handling	Handles connection errors and unsuccessful HTTP responses.
 🛠️ Built With
 
-WEBWEAVER is developed using Python and the following libraries:
+WEBWEAVER is developed using Python and three lightweight libraries.
 
 Technology	Purpose
-Python 3	Core programming language
-Requests	Sending HTTP requests
-BeautifulSoup4	Parsing HTML content
-Rich	Beautiful terminal interface
+🐍 Python 3	Core programming language
+🌐 Requests	Sends HTTP requests and retrieves webpage content
+🍜 BeautifulSoup4	Parses HTML and extracts hyperlinks
+🎨 Rich	Creates colorful and formatted terminal output
 📋 Requirements
 
 Before installing WEBWEAVER, make sure you have:
@@ -37,110 +62,114 @@ Python 3.8 or later.
 An active internet connection.
 Git (optional, for cloning the repository).
 
-Python Download: https://www.python.org/downloads/
+Don't have Python installed?
+
+Download it here:
+
+👉 https://www.python.org/downloads/
+
+Important for Windows users: During Python installation, enable the Add Python to PATH option.
 
 🚀 Installation & Setup
 
-Choose your operating system below and follow the instructions.
+Choose your operating system and follow the steps below.
 
 🪟 Windows Installation
 
-WEBWEAVER works on both Windows 10 and Windows 11.
+Step 1. Install Python
 
-Step 1 – Install Python
-
-Download Python from:
+Download Python:
 
 https://www.python.org/downloads/windows/
 
-During installation, make sure to enable:
+During installation, make sure to check:
 
 Add Python to PATH
 
-Verify your installation:
+Verify that Python is installed by opening Command Prompt and running:
 
-cmd
+bash
 python --version
 
 
-Step 2 – Clone the Repository
+Step 2. Download WEBWEAVER
 
 Open Command Prompt or PowerShell and run:
 
-cmd
+bash
 git clone https://github.com/YOUR-USERNAME/WEBWEAVER.git
 
 
-Step 3 – Enter the Project Directory
+Step 3. Open the project folder
 
-cmd
+bash
 cd WEBWEAVER
 
 
-Step 4 – Install Dependencies
+Step 4. Install the required libraries
 
-cmd
+bash
 python -m pip install -r requirements.txt
 
 
-Step 5 – Launch WEBWEAVER
+Step 5. Start WEBWEAVER
 
-cmd
+bash
 python webweaver.py
 
 
-That's it! WEBWEAVER is ready to use.
+🎉 That's it! WEBWEAVER is now running.
 
 🐧 Linux Installation
 
-Open your terminal and run:
+Open your terminal and execute these commands:
 
-Step 1 – Clone the Repository
+Step 1. Clone the repository
 
 bash
 git clone https://github.com/YOUR-USERNAME/WEBWEAVER.git
 
 
-Step 2 – Navigate to the Project
+Step 2. Navigate into the project folder
 
 bash
 cd WEBWEAVER
 
 
-Step 3 – Install Dependencies
+Step 3. Install dependencies
 
 bash
 python3 -m pip install -r requirements.txt
 
 
-Step 4 – Run the Tool
+Step 4. Run WEBWEAVER
 
 bash
 python3 webweaver.py
 
 🍎 macOS Installation
 
-Open Terminal and execute:
+Open Terminal and follow these steps:
 
-Step 1 – Clone the Repository
+Step 1. Clone the repository
 
 bash
 git clone https://github.com/YOUR-USERNAME/WEBWEAVER.git
 
 
-Step 2 – Navigate to the Project
+Step 2. Enter the project directory
 
 bash
 cd WEBWEAVER
 
 
-Step 3 – Install Dependencies
+Step 3. Install dependencies
 
 bash
 python3 -m pip install -r requirements.txt
 
 
-Step 4 – Launch WEBWEAVER
+Step 4. Launch WEBWEAVER
 
 bash
 python3 webweaver.py
@@ -149,126 +178,197 @@ python3 webweaver.py
 
 Don't have Git installed? No problem!
 
-You can download WEBWEAVER directly from GitHub.
+You can download WEBWEAVER directly as a ZIP file.
 
-Open the WEBWEAVER repository.
+Open the WEBWEAVER GitHub repository.
 Click the green Code button.
 Select Download ZIP.
 Extract the downloaded ZIP file.
-Open a terminal inside the extracted folder.
+Open a terminal inside the extracted WEBWEAVER folder.
 Install the dependencies:
 bash
 python -m pip install -r requirements.txt
 
-Start WEBWEAVER:
+Start the program:
 bash
 python webweaver.py
 
 
-On Linux or macOS, use python3 if python is unavailable.
+Note: On Linux and macOS, use python3 instead of python if necessary.
 
-💻 How to Use
+💻 How to Use WEBWEAVER
 
-Using WEBWEAVER is very simple. You don't need advanced technical knowledge to get started.
+WEBWEAVER is designed to be easy to use, even if you're new to Python.
 
-Step 1: Launch the program.
+You don't need to understand complicated commands or provide multiple configuration options.
+
+Step 1 — Launch the tool
+
+Open your terminal inside the project folder and run:
 
 bash
 python webweaver.py
 
+Step 2 — Enter a website URL
 
-Step 2: Enter the website URL when prompted.
+When prompted, enter the website you want to scan.
 
-Step 3: Enter the keyword you want to search for.
+Example:
 
-Step 4: WEBWEAVER will scan the webpage and display matching hyperlinks in a formatted table.
+text
+🌐 Enter the URL: https://example.com
 
-Example
+Step 3 — Enter a keyword
+
+Provide the keyword you want WEBWEAVER to search for.
+
+Example:
+
+text
+🔎 Enter the keyword: about
+
+Step 4 — View your results
+
+WEBWEAVER will fetch the webpage, extract its hyperlinks, and display URLs containing your keyword.
+
+Example:
+
 text
 🌐 Enter the URL: https://example.com
 
 🔎 Enter the keyword: about
 
+[+] Starting website scan...
 
-WEBWEAVER will display any extracted hyperlinks containing the keyword about.
+[+] Extracting hyperlinks...
 
-📸 Preview
+[+] Filtering matching URLs...
 
-Want to see WEBWEAVER in action?
+[+] Scan completed!
 
-Add a screenshot of the tool running in your terminal here.
 
-!WEBWEAVER Preview
+The actual matching URLs will depend on the webpage being scanned.
+
+That's how easy it is! 🕸️
+
+📸 Screenshots
+
+See WEBWEAVER in action:
+
+<p align="center">
+<img src="screenshots/preview.png" alt="WEBWEAVER Terminal Interface" width="850">
+<br>
+<i>WEBWEAVER — Colorful and simple terminal interface.</i>
+</p>
 
 📁 Project Structure
+
+Here is how the project files are organized:
+
 text
 WEBWEAVER/
 │
-├── webweaver.py
-├── requirements.txt
-├── README.md
-├── LICENSE
-├── .gitignore
+├── webweaver.py          # Main Python application
+│
+├── requirements.txt      # Required Python libraries
+│
+├── README.md             # Project documentation
+│
+├── LICENSE               # MIT License
+│
+├── .gitignore            # Files ignored by Git
 │
 └── screenshots/
-    └── preview.png
+    └── preview.png       # Project screenshot
 
+📌 What do these files do?
+webweaver.py — Contains the main functionality of the tool.
+requirements.txt — Lists the Python libraries required to run the project.
+README.md — Explains the project and how to use it.
+LICENSE — Defines the permissions for using and distributing the project.
+.gitignore — Specifies files Git should ignore.
+screenshots/ — Stores project screenshots.
 📚 Dependencies
 
-The project uses three external Python libraries.
+WEBWEAVER uses three external Python libraries:
 
-Install them individually if needed:
+requests
+beautifulsoup4
+rich
 
-bash
-pip install requests beautifulsoup4 rich
-
-
-Or install everything at once using:
+All dependencies can be installed with one command:
 
 bash
 pip install -r requirements.txt
 
-⚠️ Disclaimer
 
-WEBWEAVER is created for educational purposes and authorized web crawling.
+Alternatively, install them individually:
 
-Please use this tool responsibly.
-
-Only crawl websites you are authorized to access.
-Respect website terms of service and applicable crawling policies.
-Avoid excessive requests that could affect website performance.
-Do not attempt to access restricted or unauthorized resources.
-
-The developer is not responsible for any misuse or damage caused by improper use of this tool.
+bash
+pip install requests beautifulsoup4 rich
 
 🔮 Future Improvements
 
-Some features that could be introduced in future releases:
+WEBWEAVER is currently at version 1.0.0, but there is plenty of room to grow!
+
+Here are some features that could be introduced in future versions:
 
 Recursive website crawling.
 Export extracted URLs to TXT or CSV.
 Support for multiple keywords.
-Duplicate URL removal.
+Automatic duplicate URL removal.
 Improved URL validation.
 Custom crawling depth.
-More detailed crawling statistics.
+Detailed crawling statistics.
+Improved crawling performance.
+
+Have an idea? Contributions and suggestions are welcome!
+
+🛡️ Disclaimer
+
+WEBWEAVER is developed for educational purposes and authorized web crawling.
+
+Please use this tool responsibly.
+
+Only crawl websites you are authorized to access.
+Respect website Terms of Service and crawling policies.
+Avoid sending excessive requests that could affect website performance.
+Do not attempt to access restricted or unauthorized resources.
+
+The developer is not responsible for any misuse or damage caused by improper use of this tool.
+
 👨‍💻 About the Developer
 
 Hey! I'm Mohamed Hadi, the developer behind WEBWEAVER.
 
-I created this project to explore Python, web crawling, HTML parsing, and terminal-based application development.
+I created this project to explore Python programming, web crawling, HTML parsing, and terminal-based application development.
 
 WEBWEAVER is a small project, but it's part of my journey of learning, experimenting, and building useful tools.
 
-I'm always interested in improving my skills and creating more interesting projects.
+I'm always interested in improving my skills, exploring new technologies, and creating interesting projects.
 
-If you find WEBWEAVER useful, feel free to explore the code, share feedback, or contribute!
+If you find WEBWEAVER useful, feel free to explore the source code, share feedback, or contribute!
 
 ⭐ Support the Project
 
-If you like WEBWEAVER, consider giving this repository a ⭐ on GitHub.
+If you like WEBWEAVER, consider giving the repository a ⭐ on GitHub!
 
-Your support and feedback are always appreciated!
+Your support helps the project gain visibility and motivates further development.
+
+Found it useful? Leave a star! ⭐
+
+🤝 Contributing
+
+Contributions are always welcome!
+
+If you have ideas for improvements or discover a bug:
+
+Fork the repository.
+Create a new branch.
+Make your changes.
+Submit a Pull Request.
+
+Let's make WEBWEAVER better together!
 
 📜 License
 
@@ -278,12 +378,12 @@ You are free to use, modify, and distribute this project according to the terms 
 
 See the LICENSE file for more information.
 
-<div align="center">
-
-🕸️ WEBWEAVER v1.0.0
-
-Crawl. Discover. Extract.
-
-Made with ❤️ by Mohamed Hadi
-
-</div>
+<p align="center">
+<b>🕸️ WEBWEAVER v1.0.0</b>
+<br>
+<i>Crawl. Discover. Extract.</i>
+<br><br>
+Made with ❤️ by <b>Mohamed Hadi</b>
+<br><br>
+⭐ If you like this project, don't forget to star the repository!
+</p>
